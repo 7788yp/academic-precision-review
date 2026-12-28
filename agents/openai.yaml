@@ -1,0 +1,4 @@
+interface:
+  display_name: "科研写作逐句终审"
+  short_description: "核对论文主张与证据，保留必要限定，清理过度防御和重复解释"
+  default_prompt: "请用 $academic-precision-review 逐句核对文稿与证据，区分必要限定和过度防御，只列出有依据的修改建议。"
